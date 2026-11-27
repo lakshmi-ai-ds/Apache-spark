@@ -1,0 +1,26 @@
+import pandas as pd
+import matplotlib.pyplot as plt
+
+# Create sample dataset
+data = {
+    'Region': ['North', 'South', 'East', 'West'],
+    'Sales': [5000, 7000, 4000, 6000]
+}
+
+# Convert data into DataFrame
+df = pd.DataFrame(data)
+
+# Display dataset
+print("Sales Data:")
+print(df)
+
+# Create bar chart
+plt.bar(df['Region'], df['Sales'])
+
+# Add title and labels
+plt.title("Regional Sales Analysis")
+plt.xlabel("Region")
+plt.ylabel("Sales")
+
+# Display chart
+plt.show()
